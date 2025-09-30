@@ -1,0 +1,4 @@
+Annual Report 2023
+
+This is a sample document that could be organized by the AI agent.
+The agent should be able to categorize this as a document file.

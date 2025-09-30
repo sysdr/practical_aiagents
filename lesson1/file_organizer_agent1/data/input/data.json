@@ -1,0 +1,16 @@
+{
+  "project": "AI Agent Development",
+  "files": [
+    {
+      "name": "agent_core.py",
+      "type": "python",
+      "status": "complete"
+    },
+    {
+      "name": "main.py",
+      "type": "python",
+      "status": "complete"
+    }
+  ],
+  "test_data": true
+}

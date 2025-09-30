@@ -1,0 +1,50 @@
+2025-09-29 14:37:39,521 - TestAgent - INFO - Directory analysis completed: 4 files found
+2025-09-29 14:37:55,061 - TestAgent - INFO - Directory analysis completed: 4 files found
+2025-09-29 14:37:55,072 - TestAgent - INFO - Dry run completed for move: /var/folders/gf/jgvgwzb53w934144f3yrd5pr0000gn/T/tmpm53pnoy5/test1.txt
+2025-09-29 14:37:55,072 - TestAgent - INFO - Dry run completed for move: /var/folders/gf/jgvgwzb53w934144f3yrd5pr0000gn/T/tmpm53pnoy5/test1.txt
+2025-09-29 14:38:22,080 - TestAgent - INFO - Directory analysis completed: 4 files found
+2025-09-29 14:38:22,091 - TestAgent - INFO - Dry run completed for move: /var/folders/gf/jgvgwzb53w934144f3yrd5pr0000gn/T/tmpm2lvzenn/test1.txt
+2025-09-29 14:38:22,091 - TestAgent - INFO - Dry run completed for move: /var/folders/gf/jgvgwzb53w934144f3yrd5pr0000gn/T/tmpm2lvzenn/test1.txt
+2025-09-29 14:45:54,431 - TestAgent - INFO - Directory analysis completed: 4 files found
+2025-09-29 14:45:54,435 - TestAgent - INFO - Dry run completed for move: /var/folders/gf/jgvgwzb53w934144f3yrd5pr0000gn/T/tmph6wp1kte/test1.txt
+2025-09-29 14:45:54,435 - TestAgent - INFO - Dry run completed for move: /var/folders/gf/jgvgwzb53w934144f3yrd5pr0000gn/T/tmph6wp1kte/test1.txt
+2025-09-29 14:46:20,360 - FileOrganizerAgent - INFO - Directory analysis completed: 4 files found
+2025-09-29 14:46:20,814 - FileOrganizerAgent - ERROR - LLM reasoning failed: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-09-29 14:46:25,149 - FileOrganizerAgent - ERROR - LLM reasoning failed: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-09-29 14:46:29,472 - FileOrganizerAgent - ERROR - LLM reasoning failed: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-09-29 14:47:06,300 - FileOrganizerAgent - INFO - Directory analysis completed: 4 files found
+2025-09-29 14:47:06,782 - FileOrganizerAgent - ERROR - LLM reasoning failed: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-09-29 14:47:11,091 - FileOrganizerAgent - ERROR - LLM reasoning failed: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-09-29 14:47:15,393 - FileOrganizerAgent - ERROR - LLM reasoning failed: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-09-29 14:48:04,524 - FileOrganizerAgent - INFO - Directory analysis completed: 4 files found
+2025-09-29 14:48:08,039 - FileOrganizerAgent - ERROR - Failed to parse LLM response: Expecting value: line 1 column 1 (char 0)
+2025-09-29 14:48:51,687 - FileOrganizerAgent - INFO - Directory analysis completed: 4 files found
+2025-09-29 14:48:55,324 - FileOrganizerAgent - INFO - LLM reasoning completed: 4 actions recommended
+2025-09-29 14:49:17,226 - TestAgent - INFO - Directory analysis completed: 4 files found
+2025-09-29 14:49:17,229 - TestAgent - INFO - Dry run completed for move: /var/folders/gf/jgvgwzb53w934144f3yrd5pr0000gn/T/tmpcf5e9f_z/test1.txt
+2025-09-29 14:49:17,229 - TestAgent - INFO - Dry run completed for move: /var/folders/gf/jgvgwzb53w934144f3yrd5pr0000gn/T/tmpcf5e9f_z/test1.txt
+2025-09-29 14:52:29,205 - FileOrganizerAgent - INFO - Directory analysis completed: 4 files found
+2025-09-29 14:52:33,554 - FileOrganizerAgent - INFO - LLM reasoning completed: 4 actions recommended
+2025-09-29 14:52:33,554 - FileOrganizerAgent - INFO - Starting directory analysis...
+2025-09-29 14:52:33,554 - FileOrganizerAgent - INFO - Directory analysis completed: 4 files found
+2025-09-29 14:52:33,554 - FileOrganizerAgent - INFO - Generating organization strategy...
+2025-09-29 14:52:36,782 - FileOrganizerAgent - INFO - LLM reasoning completed: 4 actions recommended
+2025-09-29 14:52:36,784 - FileOrganizerAgent - ERROR - Action execution failed: Source file not found: file.json
+2025-09-29 14:52:36,784 - FileOrganizerAgent - ERROR - Action execution failed: Source file not found: file.txt
+2025-09-29 14:52:36,784 - FileOrganizerAgent - ERROR - Action execution failed: Source file not found: file.md
+2025-09-29 14:52:36,784 - FileOrganizerAgent - ERROR - Action execution failed: Source file not found: file.py
+2025-09-29 14:52:36,787 - FileOrganizerAgent - INFO - State saved to logs/state_session_20250929_145229.json
+2025-09-29 15:04:42,118 - FileOrganizerAgent - INFO - Directory analysis completed: 4 files found
+2025-09-29 15:04:46,767 - FileOrganizerAgent - INFO - LLM reasoning completed: 4 actions recommended
+2025-09-29 15:04:46,767 - FileOrganizerAgent - INFO - Starting directory analysis...
+2025-09-29 15:04:46,768 - FileOrganizerAgent - INFO - Directory analysis completed: 4 files found
+2025-09-29 15:04:46,769 - FileOrganizerAgent - INFO - Generating organization strategy...
+2025-09-29 15:04:50,129 - FileOrganizerAgent - INFO - LLM reasoning completed: 4 actions recommended
+2025-09-29 15:04:50,130 - FileOrganizerAgent - ERROR - Action execution failed: Source file not found: file.json
+2025-09-29 15:04:50,130 - FileOrganizerAgent - ERROR - Action execution failed: Source file not found: file.txt
+2025-09-29 15:04:50,131 - FileOrganizerAgent - ERROR - Action execution failed: Source file not found: file.md
+2025-09-29 15:04:50,131 - FileOrganizerAgent - ERROR - Action execution failed: Source file not found: file.py
+2025-09-29 15:04:50,132 - FileOrganizerAgent - INFO - State saved to logs/state_session_20250929_150442.json
+2025-09-29 15:13:09,379 - TestAgent - INFO - Directory analysis completed: 4 files found
+2025-09-29 15:13:09,383 - TestAgent - INFO - Dry run completed for move: /var/folders/gf/jgvgwzb53w934144f3yrd5pr0000gn/T/tmpvc4c7hds/test1.txt
+2025-09-29 15:13:09,383 - TestAgent - INFO - Dry run completed for move: /var/folders/gf/jgvgwzb53w934144f3yrd5pr0000gn/T/tmpvc4c7hds/test1.txt
